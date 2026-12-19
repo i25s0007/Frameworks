@@ -1,0 +1,30 @@
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.badge--active {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.badge--warning {
+  background-color: #fef9c3;
+  color: #a16207;
+}
+
+.badge--offline {
+  background-color: #e5e7eb;
+  color: #6b7280;
+}
+
+.badge[role='button'] {
+  cursor: pointer;
+}
+
+.badge[role='button']:hover {
+  filter: brightness(0.95);
+}
